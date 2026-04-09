@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <style>
+*{ margin: 0;  padding: 0; box-sizing:border-box; color: white; font-family: "Anton", sans-serif;}
+
+body{ 
+    width: 100vw;  
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: black;
+}
+
+img{
+    width: 500px;
+    position:relative;
+    left: 120px;
+}
+
+p{
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    border: none;
+    text-align: center;
+}
+
+input{
+    width: 342px;
+    padding: 20px;
+    border-radius: 20px;
+    color: #ffffff;
+    margin: 10px;
+    margin-top: 70px;
+    background: gray;
+    cursor: pointer;
+    font-size: 30px;
+    font-weight: 500;
+    
+}
+
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+  margin: 0; 
+}
+
+input:focus {
+    outline: none;
+}
+
+::placeholder{
+    font-size: 25px;
+    text-align: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    align-self: center;
+    width: 432px;
+    padding: 36px;
+    border-radius: 20px;
+    color: #ffffff;
+    background: greenyellow;
+    font-size: 32px;
+    cursor: pointer;
+    box-shadow: 0px 15px 20px rgba(174, 195, 70, 0.35);
+    font-size: 700;
+}
+
+
+    </style>
+</head>
+
+<body>
+    <section>
+        <div>
+            <img src="./assets/Template/Mobile/Log_in/sort 1.png" alt="">
+        </div>
+        <div class="itens">
+            <p>Sortear um número</p>
+            <input type="number" name="maior" class="numero1" placeholder="Entre">
+            <input type="number" name="menor" class="numero2" placeholder="E"
+            <div class="container">
+                <p><p/>
+                    <div class ="buttons">
+                <button class="sorteio" onclick="generateNumber()">Sortear</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+<script src="./JavaScript p3.js"></script>
+</html>
